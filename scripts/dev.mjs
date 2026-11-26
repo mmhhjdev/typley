@@ -30,16 +30,20 @@ for (let i = 0; i < rawArgs.length; i += 1) {
   }
 }
 
-const nextBin = path.resolve(
+// Run Next's CLI with the current Node binary. This avoids spawning
+// node_modules/.bin/next.cmd on Windows, which Node 24 rejects with EINVAL.
+const nextCli = path.resolve(
   process.cwd(),
   'node_modules',
-  '.bin',
-  process.platform === 'win32' ? 'next.cmd' : 'next'
+  'next',
+  'dist',
+  'bin',
+  'next'
 );
 
 const child = spawn(
-  nextBin,
-  ['dev', '-p', String(port), '-H', host, ...extraArgs],
+  process.execPath,
+  [nextCli, 'dev', '-p', String(port), '-H', host, ...extraArgs],
   {
     stdio: 'inherit',
     env: process.env,

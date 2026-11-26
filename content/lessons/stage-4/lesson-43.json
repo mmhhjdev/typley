@@ -1,0 +1,26 @@
+{
+  "id": 43,
+  "stage": 4,
+  "type": "lesson",
+  "language": "fa",
+  "title": "علائم پایه: نقطه و ویرگول فارسی",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (علائم پایه: نقطه و ویرگول فارسی)",
+  "targetKeys": [
+    ".",
+    "،",
+    "؛",
+    "؟"
+  ],
+  "fingerMap": {
+    ".": "right-ring",
+    "،": "right-index",
+    "؛": "right-pinky",
+    "؟": "right-pinky"
+  },
+  "drillText": "سلام، صبح بخیر. حالتان چطور است؟ آیا آماده تمرین هستید؟",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

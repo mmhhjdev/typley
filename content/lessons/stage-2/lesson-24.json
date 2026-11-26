@@ -1,0 +1,26 @@
+{
+  "id": 24,
+  "stage": 2,
+  "type": "lesson",
+  "language": "fa",
+  "title": "ردیف پایین: کلیدهای ز و ذ",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (ردیف پایین: کلیدهای ز و ذ)",
+  "targetKeys": [
+    "ق",
+    "ف",
+    "غ",
+    "ع"
+  ],
+  "fingerMap": {
+    "ق": "left-index",
+    "ف": "left-index",
+    "غ": "right-index",
+    "ع": "right-index"
+  },
+  "drillText": "زبان طوطی ظرف ورود پاییز زیبا طراوت وطن آینده",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

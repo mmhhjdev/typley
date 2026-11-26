@@ -1,0 +1,26 @@
+{
+  "id": 20,
+  "stage": 2,
+  "type": "lesson",
+  "language": "fa",
+  "title": "ردیف بالا: کلیدهای ه و خ",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (ردیف بالا: کلیدهای ه و خ)",
+  "targetKeys": [
+    "ق",
+    "ف",
+    "غ",
+    "ع"
+  ],
+  "fingerMap": {
+    "ق": "left-index",
+    "ف": "left-index",
+    "غ": "right-index",
+    "ع": "right-index"
+  },
+  "drillText": "هوشمند فردا چراغ علم و دانش در دست پرتلاش ماست",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

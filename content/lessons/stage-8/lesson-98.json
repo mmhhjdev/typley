@@ -1,0 +1,38 @@
+{
+  "id": 98,
+  "stage": 8,
+  "type": "game",
+  "language": "mixed",
+  "title": "شبیه‌ساز آزمون سرعت انگلیسی",
+  "explanation": "مرحله پایانی دوره ۱۰۰ درسی تایپلی. تمام آموخته‌های خود را در دقت، ریتم و جایگاه انگشتان به کار بگیرید. (شبیه‌ساز آزمون سرعت انگلیسی)",
+  "targetKeys": [
+    "a",
+    "s",
+    "d",
+    "f",
+    "j",
+    "k",
+    "l",
+    "e",
+    "i",
+    "o"
+  ],
+  "fingerMap": {
+    "a": "left-pinky",
+    "s": "left-ring",
+    "d": "left-middle",
+    "f": "left-index",
+    "j": "right-index",
+    "k": "right-middle",
+    "l": "right-ring",
+    "e": "left-middle",
+    "i": "right-middle",
+    "o": "right-ring"
+  },
+  "drillText": "تبریک! شما در آستانه پایان دوره ۱۰۰ درسی تایپلی هستید؛ با تمرکز کامل این آزمون نهایی را به پایان برسانید.",
+  "passThreshold": {
+    "minAccuracy": 94,
+    "minWpm": 36
+  },
+  "isAssessment": false
+}

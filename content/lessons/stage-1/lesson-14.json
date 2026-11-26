@@ -1,0 +1,28 @@
+{
+  "id": 14,
+  "stage": 1,
+  "type": "review",
+  "language": "fa",
+  "title": "مرور جامع کلیدهای ردیف خانه",
+  "explanation": "جمله‌های کوتاه ساخته‌شده تنها با کلیدهای ردیف خانه برای مرور کامل پیش از آزمون مرحله اول.",
+  "targetKeys": ["ش", "س", "ی", "ب", "ل", "ا", "ت", "ن", "م", "ک", "گ"],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ل": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky",
+    "گ": "right-pinky"
+  },
+  "drillText": "مینا کتاب سبز من است نیما با سبد گل آمد شب ساکت و مناسب است",
+  "passThreshold": {
+    "minAccuracy": 91,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

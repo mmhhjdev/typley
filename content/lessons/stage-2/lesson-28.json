@@ -1,0 +1,26 @@
+{
+  "id": 28,
+  "stage": 2,
+  "type": "lesson",
+  "language": "fa",
+  "title": "بازی آموزشی شکار کلیدهای ردیف پایین",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (بازی آموزشی شکار کلیدهای ردیف پایین)",
+  "targetKeys": [
+    "ق",
+    "ف",
+    "غ",
+    "ع"
+  ],
+  "fingerMap": {
+    "ق": "left-index",
+    "ف": "left-index",
+    "غ": "right-index",
+    "ع": "right-index"
+  },
+  "drillText": "جشن چشم روز ذهن درس جام چراغ راه دست زمان",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

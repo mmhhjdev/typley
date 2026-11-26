@@ -1,0 +1,38 @@
+{
+  "id": 42,
+  "stage": 3,
+  "type": "assessment",
+  "language": "mixed",
+  "title": "آزمون پایان مرحله ۳: تسلط بر اعداد",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (آزمون پایان مرحله ۳: تسلط بر اعداد)",
+  "targetKeys": [
+    "۱",
+    "۲",
+    "۳",
+    "۴",
+    "۵",
+    "۶",
+    "۷",
+    "۸",
+    "۹",
+    "۰"
+  ],
+  "fingerMap": {
+    "۱": "left-pinky",
+    "۲": "left-ring",
+    "۳": "left-middle",
+    "۴": "left-index",
+    "۵": "left-index",
+    "۶": "right-index",
+    "۷": "right-index",
+    "۸": "right-middle",
+    "۹": "right-ring",
+    "۰": "right-pinky"
+  },
+  "drillText": "67 78 89 90 60 79 86 970 680 796",
+  "passThreshold": {
+    "minAccuracy": 91,
+    "minWpm": 25
+  },
+  "isAssessment": true
+}

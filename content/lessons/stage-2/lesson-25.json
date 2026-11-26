@@ -1,0 +1,30 @@
+{
+  "id": 25,
+  "stage": 2,
+  "type": "practice",
+  "language": "fa",
+  "title": "ردیف پایین: کلیدهای ط و ظ",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (ردیف پایین: کلیدهای ط و ظ)",
+  "targetKeys": [
+    "ض",
+    "ص",
+    "ث",
+    "ه",
+    "خ",
+    "ح"
+  ],
+  "fingerMap": {
+    "ض": "left-pinky",
+    "ص": "left-ring",
+    "ث": "left-middle",
+    "ه": "right-middle",
+    "خ": "right-ring",
+    "ح": "right-pinky"
+  },
+  "drillText": "هوشمند فردا چراغ علم و دانش در دست پرتلاش ماست",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

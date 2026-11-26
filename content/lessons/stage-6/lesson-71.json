@@ -1,0 +1,36 @@
+{
+  "id": 71,
+  "stage": 6,
+  "type": "lesson",
+  "language": "en",
+  "title": "English Top Row: QWERT and YUIOP",
+  "explanation": "Keep your eyes on the screen and return every finger to A S D F and J K L ; after each stroke. (English Top Row: QWERT and YUIOP)",
+  "targetKeys": [
+    "z",
+    "x",
+    "c",
+    "v",
+    "b",
+    "n",
+    "m",
+    ",",
+    "."
+  ],
+  "fingerMap": {
+    "z": "left-pinky",
+    "x": "left-ring",
+    "c": "left-middle",
+    "v": "left-index",
+    "b": "left-index",
+    "n": "right-index",
+    "m": "right-index",
+    ",": "right-middle",
+    ".": "right-ring"
+  },
+  "drillText": "clean TypeScript functions make frontend apps reliable and easy to test",
+  "passThreshold": {
+    "minAccuracy": 92,
+    "minWpm": 30
+  },
+  "isAssessment": false
+}

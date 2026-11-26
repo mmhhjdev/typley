@@ -1,0 +1,38 @@
+{
+  "id": 33,
+  "stage": 3,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "هماهنگی هر دو دست روی ردیف اعداد",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (هماهنگی هر دو دست روی ردیف اعداد)",
+  "targetKeys": [
+    "۱",
+    "۲",
+    "۳",
+    "۴",
+    "۵",
+    "۶",
+    "۷",
+    "۸",
+    "۹",
+    "۰"
+  ],
+  "fingerMap": {
+    "۱": "left-pinky",
+    "۲": "left-ring",
+    "۳": "left-middle",
+    "۴": "left-index",
+    "۵": "left-index",
+    "۶": "right-index",
+    "۷": "right-index",
+    "۸": "right-middle",
+    "۹": "right-ring",
+    "۰": "right-pinky"
+  },
+  "drillText": "10 25 38 49 50 61 72 83 94 100 2026",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

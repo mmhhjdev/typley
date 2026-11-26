@@ -1,0 +1,28 @@
+{
+  "id": 13,
+  "stage": 1,
+  "type": "game",
+  "language": "fa",
+  "title": "بازی آموزشی سرعت در ردیف خانه",
+  "explanation": "در این چالش کوتاه باید تمام حروف ردیف خانه را با سرعت بالا و خطای کم پشت سر هم تایپ کنید.",
+  "targetKeys": ["ش", "س", "ی", "ب", "ل", "ا", "ت", "ن", "م", "ک", "گ"],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ل": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky",
+    "گ": "right-pinky"
+  },
+  "drillText": "کتاب سبد آسمان سنگین نمایش گلستان بستان تمنا سلامتی",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 17
+  },
+  "isAssessment": false
+}

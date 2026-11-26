@@ -1,0 +1,22 @@
+{
+  "id": 9,
+  "stage": 1,
+  "type": "practice",
+  "language": "fa",
+  "title": "هماهنگی دست چپ: ش، س، ی، ب",
+  "explanation": "تمرین پیوسته برای تقویت هماهنگی چهار انگشت دست چپ روی ردیف خانه همراه با کلید فاصله توسط شست.",
+  "targetKeys": ["ش", "س", "ی", "ب", " "],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    " ": "thumb"
+  },
+  "drillText": "شب سیب بیش شبی بیس شیب سیب شب بیش شبی",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 14
+  },
+  "isAssessment": false
+}

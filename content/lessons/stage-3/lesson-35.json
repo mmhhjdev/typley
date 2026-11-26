@@ -1,0 +1,28 @@
+{
+  "id": 35,
+  "stage": 3,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "تایپ تاریخ و ساعت‌های روزمره",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (تایپ تاریخ و ساعت‌های روزمره)",
+  "targetKeys": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "0"
+  ],
+  "fingerMap": {
+    "0": "right-pinky",
+    "6": "right-index",
+    "7": "right-index",
+    "8": "right-middle",
+    "9": "right-ring"
+  },
+  "drillText": "نسخه 2 و شماره 48 در تاریخ 1405 با کد 7390 ثبت شد",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

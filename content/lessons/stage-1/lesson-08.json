@@ -1,0 +1,21 @@
+{
+  "id": 8,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "انگشت کوچک: کلیدهای ش و ک",
+  "explanation": "انگشت کوچک چپ روی ش و انگشت کوچک راست روی ک قرار می‌گیرد. هنگام زدن این کلیدها مچ دست را نچرخانید.",
+  "targetKeys": ["ش", "ک", "ب", "ت"],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "ک": "right-pinky",
+    "ب": "left-index",
+    "ت": "right-index"
+  },
+  "drillText": "شک کش بشک تکش شبت کتب شک کش شبک تشک شک",
+  "passThreshold": {
+    "minAccuracy": 87,
+    "minWpm": 13
+  },
+  "isAssessment": false
+}

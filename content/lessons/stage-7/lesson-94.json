@@ -1,0 +1,32 @@
+{
+  "id": 94,
+  "stage": 7,
+  "type": "assessment",
+  "language": "mixed",
+  "title": "آزمون پایان مرحله ۷: سرعت و دقت پیشرفته",
+  "explanation": "در این مرحله سرعت و دقت به‌طور هم‌زمان سنجیده می‌شوند؛ آرامش و ریتم پیوسته کلید موفقیت است. (آزمون پایان مرحله ۷: سرعت و دقت پیشرفته)",
+  "targetKeys": [
+    "ک",
+    "د",
+    "ر",
+    "c",
+    "o",
+    "d",
+    "e"
+  ],
+  "fingerMap": {
+    "ک": "right-pinky",
+    "د": "right-index",
+    "ر": "left-index",
+    "c": "left-middle",
+    "o": "right-ring",
+    "d": "left-middle",
+    "e": "left-middle"
+  },
+  "drillText": "Focus on smooth transitions between Persian prose and English technical terms like API and SQL.",
+  "passThreshold": {
+    "minAccuracy": 95,
+    "minWpm": 37
+  },
+  "isAssessment": true
+}

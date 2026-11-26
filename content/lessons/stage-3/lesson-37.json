@@ -1,0 +1,28 @@
+{
+  "id": 37,
+  "stage": 3,
+  "type": "game",
+  "language": "mixed",
+  "title": "بازی آموزشی سرعت در تایپ اعداد",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (بازی آموزشی سرعت در تایپ اعداد)",
+  "targetKeys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "fingerMap": {
+    "1": "left-pinky",
+    "2": "left-ring",
+    "3": "left-middle",
+    "4": "left-index",
+    "5": "left-index"
+  },
+  "drillText": "67 78 89 90 60 79 86 970 680 796",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

@@ -1,0 +1,34 @@
+{
+  "id": 91,
+  "stage": 7,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "اصلاح عادت نگاه کردن به کیبورد",
+  "explanation": "در این مرحله سرعت و دقت به‌طور هم‌زمان سنجیده می‌شوند؛ آرامش و ریتم پیوسته کلید موفقیت است. (اصلاح عادت نگاه کردن به کیبورد)",
+  "targetKeys": [
+    "ت",
+    "ا",
+    "ی",
+    "پ",
+    "t",
+    "y",
+    "p",
+    "e"
+  ],
+  "fingerMap": {
+    "ت": "right-index",
+    "ا": "right-index",
+    "ی": "left-middle",
+    "پ": "left-pinky",
+    "t": "left-index",
+    "y": "right-index",
+    "p": "right-pinky",
+    "e": "left-middle"
+  },
+  "drillText": "در پروژه Typlay کدهای TypeScript و Next.js برای سرعت بالا بهینه شده‌اند.",
+  "passThreshold": {
+    "minAccuracy": 93,
+    "minWpm": 33
+  },
+  "isAssessment": false
+}

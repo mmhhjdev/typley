@@ -1,0 +1,26 @@
+{
+  "id": 54,
+  "stage": 4,
+  "type": "assessment",
+  "language": "fa",
+  "title": "آزمون پایان مرحله ۴: نشانه‌گذاری فارسی",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (آزمون پایان مرحله ۴: نشانه‌گذاری فارسی)",
+  "targetKeys": [
+    "!",
+    ":",
+    "«",
+    "»"
+  ],
+  "fingerMap": {
+    "!": "right-index",
+    ":": "right-index",
+    "«": "right-index",
+    "»": "right-index"
+  },
+  "drillText": "چرا تمرین روزانه مهم است؟ زیرا مهارت، دقت و سرعت را هم‌زمان می‌سازد.",
+  "passThreshold": {
+    "minAccuracy": 92,
+    "minWpm": 28
+  },
+  "isAssessment": true
+}

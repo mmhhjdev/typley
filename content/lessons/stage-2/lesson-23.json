@@ -1,0 +1,28 @@
+{
+  "id": 23,
+  "stage": 2,
+  "type": "game",
+  "language": "fa",
+  "title": "ردیف پایین: کلیدهای ر و د",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (ردیف پایین: کلیدهای ر و د)",
+  "targetKeys": [
+    "ز",
+    "ط",
+    "ظ",
+    "و",
+    "ئ"
+  ],
+  "fingerMap": {
+    "ز": "left-middle",
+    "ط": "left-ring",
+    "ظ": "left-pinky",
+    "و": "right-middle",
+    "ئ": "right-index"
+  },
+  "drillText": "جشن چشم روز ذهن درس جام چراغ راه دست زمان",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

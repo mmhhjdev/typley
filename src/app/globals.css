@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@import "../styles/fonts.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --brand-orange: #FF7A1A;
+  --brand-orange-strong: #E8650B;
+  --brand-orange-text: #C2410C;
+  --brand-orange-soft: #FFF3EA;
+
+  --surface: #FFFFFF;
+  --surface-muted: #FAFAF9;
+  --border: #EFE7E0;
+  --text: #1C1917;
+  --text-muted: #78716C;
+
+  --typing-correct-text: #16A34A;
+  --typing-correct-bg: #DCFCE7;
+  --typing-wrong-text: #DC2626;
+  --typing-wrong-bg: #FEE2E2;
+  --typing-untyped: #A8A29E;
+  --typing-word-active: rgba(255, 122, 26, 0.08);
+
+  --radius-control: 12px;
+  --radius-card: 14px;
+  --radius-container: 20px;
+
+  --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.05);
+  --shadow-soft: 0 8px 24px rgba(28, 25, 23, 0.06);
+}
+
+.dark {
+  --brand-orange: #FF7A1A;
+  --brand-orange-strong: #E8650B;
+  --brand-orange-text: #FB923C;
+  --brand-orange-soft: rgba(255, 122, 26, 0.14);
+
+  --surface: #1C1917;
+  --surface-muted: #0C0A09;
+  --border: #292524;
+  --text: #FAFAF9;
+  --text-muted: #A8A29E;
+
+  --typing-correct-text: #4ADE80;
+  --typing-correct-bg: rgba(22, 163, 74, 0.22);
+  --typing-wrong-text: #F87171;
+  --typing-wrong-bg: rgba(220, 38, 38, 0.22);
+  --typing-untyped: #78716C;
+  --typing-word-active: rgba(255, 122, 26, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-muted);
+  color: var(--text);
+  font-family: var(--font-fa-ui);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="en"] body {
+  font-family: var(--font-en-ui);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-fa-display);
+  text-wrap: balance;
+}
+
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] h3,
+html[lang="en"] .font-display {
+  font-family: var(--font-en-ui);
+}
+
+.font-typing-fa {
+  font-family: var(--font-fa-typing);
+  line-height: 2;
+}
+
+.font-typing-en {
+  font-family: var(--font-en-typing);
+  line-height: 1.8;
+}
+
+/* Fixed diagonal orange thin lines at ~4% opacity */
+.typlay-pattern-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(255, 122, 26, 0.04) 0px,
+    rgba(255, 122, 26, 0.04) 1px,
+    transparent 1px,
+    transparent 20px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 2px solid var(--brand-orange);
+  outline-offset: 2px;
+}

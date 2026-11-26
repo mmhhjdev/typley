@@ -1,0 +1,20 @@
+{
+  "id": 1,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "آشنایی با ردیف خانه: کلیدهای ب و ت",
+  "explanation": "دو انگشت اشاره خود را روی کلیدهای ب (چپ) و ت (راست) قرار دهید. برجستگی کوچک روی این دو کلید به شما کمک می‌کند بدون نگاه کردن به صفحه‌کلید جای انگشتان را پیدا کنید.",
+  "targetKeys": ["ب", "ت", " "],
+  "fingerMap": {
+    "ب": "left-index",
+    "ت": "right-index",
+    " ": "thumb"
+  },
+  "drillText": "بت تب بت تب بب تت بت تب بت تب بب تت بت تب",
+  "passThreshold": {
+    "minAccuracy": 85,
+    "minWpm": 8
+  },
+  "isAssessment": false
+}

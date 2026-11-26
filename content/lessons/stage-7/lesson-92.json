@@ -1,0 +1,32 @@
+{
+  "id": 92,
+  "stage": 7,
+  "type": "practice",
+  "language": "mixed",
+  "title": "تمرین سرعت ۵۰ کلمه در دقیقه",
+  "explanation": "در این مرحله سرعت و دقت به‌طور هم‌زمان سنجیده می‌شوند؛ آرامش و ریتم پیوسته کلید موفقیت است. (تمرین سرعت ۵۰ کلمه در دقیقه)",
+  "targetKeys": [
+    "ک",
+    "د",
+    "ر",
+    "c",
+    "o",
+    "d",
+    "e"
+  ],
+  "fingerMap": {
+    "ک": "right-pinky",
+    "د": "right-index",
+    "ر": "left-index",
+    "c": "left-middle",
+    "o": "right-ring",
+    "d": "left-middle",
+    "e": "left-middle"
+  },
+  "drillText": "تایپ دوزبانه به شما کمک می‌کند هنگام نوشتن مستندات فنی و ایمیل‌ها بسیار سریع‌تر عمل کنید.",
+  "passThreshold": {
+    "minAccuracy": 93,
+    "minWpm": 33
+  },
+  "isAssessment": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": 44,
+  "stage": 4,
+  "type": "practice",
+  "language": "fa",
+  "title": "علائم پرسش و تعجب در نگارش فارسی",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (علائم پرسش و تعجب در نگارش فارسی)",
+  "targetKeys": [
+    "‌",
+    "-",
+    "(",
+    ")"
+  ],
+  "fingerMap": {
+    "‌": "left-index",
+    "-": "right-pinky",
+    "(": "right-index",
+    ")": "right-index"
+  },
+  "drillText": "می‌نویسم، می‌خوانم، برنامه‌نویسی و کتاب‌ها با نیم‌فاصله زیبا می‌شوند.",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

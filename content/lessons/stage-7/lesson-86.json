@@ -1,0 +1,32 @@
+{
+  "id": 86,
+  "stage": 7,
+  "type": "practice",
+  "language": "mixed",
+  "title": "کاهش خطای انگشتان حلقه و کوچک",
+  "explanation": "در این مرحله سرعت و دقت به‌طور هم‌زمان سنجیده می‌شوند؛ آرامش و ریتم پیوسته کلید موفقیت است. (کاهش خطای انگشتان حلقه و کوچک)",
+  "targetKeys": [
+    "ک",
+    "د",
+    "ر",
+    "c",
+    "o",
+    "d",
+    "e"
+  ],
+  "fingerMap": {
+    "ک": "right-pinky",
+    "د": "right-index",
+    "ر": "left-index",
+    "c": "left-middle",
+    "o": "right-ring",
+    "d": "left-middle",
+    "e": "left-middle"
+  },
+  "drillText": "Focus on smooth transitions between Persian prose and English technical terms like API and SQL.",
+  "passThreshold": {
+    "minAccuracy": 93,
+    "minWpm": 33
+  },
+  "isAssessment": false
+}

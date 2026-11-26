@@ -1,0 +1,34 @@
+{
+  "id": 85,
+  "stage": 7,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "تمرین ریتم ثابت برای عبور از ۴۰ WPM",
+  "explanation": "در این مرحله سرعت و دقت به‌طور هم‌زمان سنجیده می‌شوند؛ آرامش و ریتم پیوسته کلید موفقیت است. (تمرین ریتم ثابت برای عبور از ۴۰ WPM)",
+  "targetKeys": [
+    "ت",
+    "ا",
+    "ی",
+    "پ",
+    "t",
+    "y",
+    "p",
+    "e"
+  ],
+  "fingerMap": {
+    "ت": "right-index",
+    "ا": "right-index",
+    "ی": "left-middle",
+    "پ": "left-pinky",
+    "t": "left-index",
+    "y": "right-index",
+    "p": "right-pinky",
+    "e": "left-middle"
+  },
+  "drillText": "سرعت بالا بدون دقت پایدار ارزش عملی ندارد؛ ابتدا خطا را به حداقل برسانید.",
+  "passThreshold": {
+    "minAccuracy": 93,
+    "minWpm": 33
+  },
+  "isAssessment": false
+}

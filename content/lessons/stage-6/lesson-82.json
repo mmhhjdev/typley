@@ -1,0 +1,38 @@
+{
+  "id": 82,
+  "stage": 6,
+  "type": "assessment",
+  "language": "en",
+  "title": "Stage 6 Assessment: English Keyboard Mastery",
+  "explanation": "Keep your eyes on the screen and return every finger to A S D F and J K L ; after each stroke. (Stage 6 Assessment: English Keyboard Mastery)",
+  "targetKeys": [
+    "q",
+    "w",
+    "e",
+    "r",
+    "t",
+    "y",
+    "u",
+    "i",
+    "o",
+    "p"
+  ],
+  "fingerMap": {
+    "q": "left-pinky",
+    "w": "left-ring",
+    "e": "left-middle",
+    "r": "left-index",
+    "t": "left-index",
+    "y": "right-index",
+    "u": "right-index",
+    "i": "right-middle",
+    "o": "right-ring",
+    "p": "right-pinky"
+  },
+  "drillText": "the quick brown fox jumps over the lazy dog near the quiet river",
+  "passThreshold": {
+    "minAccuracy": 94,
+    "minWpm": 34
+  },
+  "isAssessment": true
+}

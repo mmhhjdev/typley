@@ -1,0 +1,26 @@
+{
+  "id": 50,
+  "stage": 4,
+  "type": "practice",
+  "language": "fa",
+  "title": "بازی آموزشی دقت در نیم‌فاصله",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (بازی آموزشی دقت در نیم‌فاصله)",
+  "targetKeys": [
+    "‌",
+    "-",
+    "(",
+    ")"
+  ],
+  "fingerMap": {
+    "‌": "left-index",
+    "-": "right-pinky",
+    "(": "right-index",
+    ")": "right-index"
+  },
+  "drillText": "چرا تمرین روزانه مهم است؟ زیرا مهارت، دقت و سرعت را هم‌زمان می‌سازد.",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

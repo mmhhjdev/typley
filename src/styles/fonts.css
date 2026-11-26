@@ -1,0 +1,54 @@
+/* ==========================================================================
+ * Typlay font declarations
+ * Files live in /public/fonts (woff2 only). Paths are absolute so they work
+ * on the custom domain root.
+ *
+ * Licensing: Yekan Bakh is a proprietary font (requires a web license from
+ * fontiran.com for a commercial site). Shabnam shows "All Rights Reserved"
+ * (FontNegar). Check both before public launch. See public/fonts/LICENSE-NOTES.txt
+ * ========================================================================== */
+
+/* Headings: Yekan Bakh */
+@font-face { font-family: 'TyplayFaDisplay'; src: url('/fonts/yekan-bakh-bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TyplayFaDisplay'; src: url('/fonts/yekan-bakh-extrabold.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TyplayFaDisplay'; src: url('/fonts/yekan-bakh-black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
+
+/* Body / UI: Shabnam */
+@font-face { font-family: 'TyplayFaUI'; src: url('/fonts/shabnam-light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TyplayFaUI'; src: url('/fonts/shabnam-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TyplayFaUI'; src: url('/fonts/shabnam-medium.woff2') format('woff2'); font-weight: 500 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TyplayFaUI'; src: url('/fonts/shabnam-bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* Persian typing text: Shabnam regular (legible at large sizes) */
+@font-face { font-family: 'TyplayFaTyping'; src: url('/fonts/shabnam-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+
+/* English UI and typing text: Shabnam includes Latin glyphs */
+@font-face { font-family: 'TyplayEnUI'; src: url('/fonts/shabnam-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'TyplayEnUI'; src: url('/fonts/shabnam-bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* Neutral metric-matched fallbacks while files load */
+@font-face {
+  font-family: 'TyplayFaFallback';
+  src: local('Tahoma'), local('Segoe UI'), local('Arial');
+  size-adjust: 100%;
+  ascent-override: 95%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'TyplayEnFallback';
+  src: local('Segoe UI'), local('Helvetica Neue'), local('Arial');
+  size-adjust: 100%;
+  ascent-override: 92%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+
+:root {
+  --font-fa-display: 'TyplayFaDisplay', 'TyplayFaFallback', Tahoma, sans-serif;
+  --font-fa-ui: 'TyplayFaUI', 'TyplayFaFallback', Tahoma, sans-serif;
+  --font-fa-typing: 'TyplayFaTyping', 'TyplayFaUI', 'TyplayFaFallback', Tahoma, sans-serif;
+  --font-en-ui: 'TyplayEnUI', 'TyplayEnFallback', system-ui, -apple-system, sans-serif;
+  --font-en-typing: 'TyplayEnUI', ui-monospace, SFMono-Regular, Menlo, monospace;
+}

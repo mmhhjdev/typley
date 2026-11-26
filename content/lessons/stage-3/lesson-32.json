@@ -1,0 +1,28 @@
+{
+  "id": 32,
+  "stage": 3,
+  "type": "practice",
+  "language": "mixed",
+  "title": "تمرین اعداد ردیف بالایی: ۶ تا ۰ (دست راست)",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (تمرین اعداد ردیف بالایی: ۶ تا ۰ (دست راست))",
+  "targetKeys": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "0"
+  ],
+  "fingerMap": {
+    "0": "right-pinky",
+    "6": "right-index",
+    "7": "right-index",
+    "8": "right-middle",
+    "9": "right-ring"
+  },
+  "drillText": "67 78 89 90 60 79 86 970 680 796",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

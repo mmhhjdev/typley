@@ -1,0 +1,38 @@
+{
+  "id": 70,
+  "stage": 6,
+  "type": "practice",
+  "language": "en",
+  "title": "English Index Stretches: G and H",
+  "explanation": "Keep your eyes on the screen and return every finger to A S D F and J K L ; after each stroke. (English Index Stretches: G and H)",
+  "targetKeys": [
+    "q",
+    "w",
+    "e",
+    "r",
+    "t",
+    "y",
+    "u",
+    "i",
+    "o",
+    "p"
+  ],
+  "fingerMap": {
+    "q": "left-pinky",
+    "w": "left-ring",
+    "e": "left-middle",
+    "r": "left-index",
+    "t": "left-index",
+    "y": "right-index",
+    "u": "right-index",
+    "i": "right-middle",
+    "o": "right-ring",
+    "p": "right-pinky"
+  },
+  "drillText": "the quick brown fox jumps over the lazy dog near the quiet river",
+  "passThreshold": {
+    "minAccuracy": 92,
+    "minWpm": 30
+  },
+  "isAssessment": false
+}

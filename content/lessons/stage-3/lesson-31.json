@@ -1,0 +1,28 @@
+{
+  "id": 31,
+  "stage": 3,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "آشنایی با ردیف اعداد: ۱ تا ۵ (دست چپ)",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (آشنایی با ردیف اعداد: ۱ تا ۵ (دست چپ))",
+  "targetKeys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "fingerMap": {
+    "1": "left-pinky",
+    "2": "left-ring",
+    "3": "left-middle",
+    "4": "left-index",
+    "5": "left-index"
+  },
+  "drillText": "12 23 34 45 15 24 35 142 351 204 513",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "stage": 1,
+  "type": "practice",
+  "language": "fa",
+  "title": "تمرین سرعت در چهار کلید ب، ت، ی، ن",
+  "explanation": "هدف در این تمرین کاهش مکث بین ضربه‌هاست. پس از زدن هر کلید، انگشت همان لحظه به موقعیت پایه برگردد.",
+  "targetKeys": ["ب", "ت", "ی", "ن", " "],
+  "fingerMap": {
+    "ب": "left-index",
+    "ت": "right-index",
+    "ی": "left-middle",
+    "ن": "right-middle",
+    " ": "thumb"
+  },
+  "drillText": "نبی تبی بین نیت تب تن بن ین نبی تبی بین نیت",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 13
+  },
+  "isAssessment": false
+}

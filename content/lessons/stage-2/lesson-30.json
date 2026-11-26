@@ -1,0 +1,28 @@
+{
+  "id": 30,
+  "stage": 2,
+  "type": "assessment",
+  "language": "fa",
+  "title": "آزمون پایان مرحله ۲: ردیف بالا و پایین",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (آزمون پایان مرحله ۲: ردیف بالا و پایین)",
+  "targetKeys": [
+    "ج",
+    "چ",
+    "ر",
+    "ذ",
+    "د"
+  ],
+  "fingerMap": {
+    "ج": "right-pinky",
+    "چ": "right-pinky",
+    "ر": "left-index",
+    "ذ": "left-index",
+    "د": "right-index"
+  },
+  "drillText": "هوشمند فردا چراغ علم و دانش در دست پرتلاش ماست",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 22
+  },
+  "isAssessment": true
+}

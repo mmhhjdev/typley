@@ -1,0 +1,21 @@
+{
+  "id": 11,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "کشش اشاره به مرکز: کلیدهای ل و ا",
+  "explanation": "انگشت اشاره چپ برای زدن «ل» یک خانه به داخل حرکت می‌کند و انگشت اشاره راست برای زدن «ا» یک خانه به داخل می‌رود و فوراً بازمی‌گردد.",
+  "targetKeys": ["ل", "ا", "ب", "ت"],
+  "fingerMap": {
+    "ل": "left-index",
+    "ا": "right-index",
+    "ب": "left-index",
+    "ت": "right-index"
+  },
+  "drillText": "لا ال بال تاب لاب تال بالا تالا بال تاب لاب",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 15
+  },
+  "isAssessment": false
+}

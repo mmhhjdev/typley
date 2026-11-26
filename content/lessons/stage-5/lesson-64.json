@@ -1,0 +1,40 @@
+{
+  "id": 64,
+  "stage": 5,
+  "type": "practice",
+  "language": "fa",
+  "title": "تمرین متن‌های طولانی بدون توقف",
+  "explanation": "در کلیدهای ترکیبی با Shift، همواره کلید Shift را با انگشت کوچک دست مقابل نگه دارید. (تمرین متن‌های طولانی بدون توقف)",
+  "targetKeys": [
+    "ش",
+    "س",
+    "ی",
+    "ب",
+    "ل",
+    "ا",
+    "ت",
+    "ن",
+    "م",
+    "ک",
+    "گ"
+  ],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ل": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky",
+    "گ": "right-pinky"
+  },
+  "drillText": "پاییز آرام از راه رسید و برگ‌های زرین در کوچه باغ پراکنده شدند.",
+  "passThreshold": {
+    "minAccuracy": 91,
+    "minWpm": 27
+  },
+  "isAssessment": false
+}

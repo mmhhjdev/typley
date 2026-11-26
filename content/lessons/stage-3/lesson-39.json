@@ -1,0 +1,38 @@
+{
+  "id": 39,
+  "stage": 3,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "تمرین اعداد در متن‌های فارسی",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (تمرین اعداد در متن‌های فارسی)",
+  "targetKeys": [
+    "۱",
+    "۲",
+    "۳",
+    "۴",
+    "۵",
+    "۶",
+    "۷",
+    "۸",
+    "۹",
+    "۰"
+  ],
+  "fingerMap": {
+    "۱": "left-pinky",
+    "۲": "left-ring",
+    "۳": "left-middle",
+    "۴": "left-index",
+    "۵": "left-index",
+    "۶": "right-index",
+    "۷": "right-index",
+    "۸": "right-middle",
+    "۹": "right-ring",
+    "۰": "right-pinky"
+  },
+  "drillText": "کد 1405 ساعت 08:30 صفحه 24 شماره 97 و عدد 516",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

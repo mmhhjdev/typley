@@ -1,0 +1,26 @@
+{
+  "id": 52,
+  "stage": 4,
+  "type": "practice",
+  "language": "fa",
+  "title": "تمرین نگارش رسمی و اداری",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (تمرین نگارش رسمی و اداری)",
+  "targetKeys": [
+    ".",
+    "،",
+    "؛",
+    "؟"
+  ],
+  "fingerMap": {
+    ".": "right-ring",
+    "،": "right-index",
+    "؛": "right-pinky",
+    "؟": "right-pinky"
+  },
+  "drillText": "می‌نویسم، می‌خوانم، برنامه‌نویسی و کتاب‌ها با نیم‌فاصله زیبا می‌شوند.",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": 53,
+  "stage": 4,
+  "type": "review",
+  "language": "fa",
+  "title": "مرور جامع علائم و نیم‌فاصله",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (مرور جامع علائم و نیم‌فاصله)",
+  "targetKeys": [
+    "‌",
+    "-",
+    "(",
+    ")"
+  ],
+  "fingerMap": {
+    "‌": "left-index",
+    "-": "right-pinky",
+    "(": "right-index",
+    ")": "right-index"
+  },
+  "drillText": "توجه: در نگارش دقیق «تایپلی»، علائم (نقطه و ویرگول) بسیار مهم‌اند!",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

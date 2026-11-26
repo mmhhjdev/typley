@@ -1,0 +1,38 @@
+{
+  "id": 36,
+  "stage": 3,
+  "type": "practice",
+  "language": "mixed",
+  "title": "تمرین کدهای پستی و شماره پیگیری",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (تمرین کدهای پستی و شماره پیگیری)",
+  "targetKeys": [
+    "۱",
+    "۲",
+    "۳",
+    "۴",
+    "۵",
+    "۶",
+    "۷",
+    "۸",
+    "۹",
+    "۰"
+  ],
+  "fingerMap": {
+    "۱": "left-pinky",
+    "۲": "left-ring",
+    "۳": "left-middle",
+    "۴": "left-index",
+    "۵": "left-index",
+    "۶": "right-index",
+    "۷": "right-index",
+    "۸": "right-middle",
+    "۹": "right-ring",
+    "۰": "right-pinky"
+  },
+  "drillText": "12 23 34 45 15 24 35 142 351 204 513",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

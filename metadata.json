@@ -1,0 +1,6 @@
+{
+  "name": "Typlay — تایپلی",
+  "description": "پلتفرم دوزبانه آموزش تایپ ده‌انگشتی، تست سرعت تایپ، بازی‌های تایپ و رقابت زنده فارسی و انگلیسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

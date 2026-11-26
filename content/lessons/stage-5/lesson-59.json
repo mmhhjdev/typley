@@ -1,0 +1,26 @@
+{
+  "id": 59,
+  "stage": 5,
+  "type": "lesson",
+  "language": "fa",
+  "title": "پاراگراف‌نویسی علمی و فناوری",
+  "explanation": "در کلیدهای ترکیبی با Shift، همواره کلید Shift را با انگشت کوچک دست مقابل نگه دارید. (پاراگراف‌نویسی علمی و فناوری)",
+  "targetKeys": [
+    "پ",
+    "ژ",
+    "آ",
+    "ئ"
+  ],
+  "fingerMap": {
+    "پ": "left-pinky",
+    "ژ": "right-pinky",
+    "آ": "right-index",
+    "ئ": "right-index"
+  },
+  "drillText": "پژوهش آفتاب آرامش پروانه ژاله آیینه پرنده آرزو",
+  "passThreshold": {
+    "minAccuracy": 91,
+    "minWpm": 27
+  },
+  "isAssessment": false
+}

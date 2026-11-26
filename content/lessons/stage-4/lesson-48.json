@@ -1,0 +1,26 @@
+{
+  "id": 48,
+  "stage": 4,
+  "type": "practice",
+  "language": "fa",
+  "title": "نقطه‌ویرگول، دونقطه و خط تیره",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (نقطه‌ویرگول، دونقطه و خط تیره)",
+  "targetKeys": [
+    "!",
+    ":",
+    "«",
+    "»"
+  ],
+  "fingerMap": {
+    "!": "right-index",
+    ":": "right-index",
+    "«": "right-index",
+    "»": "right-index"
+  },
+  "drillText": "می‌نویسم، می‌خوانم، برنامه‌نویسی و کتاب‌ها با نیم‌فاصله زیبا می‌شوند.",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

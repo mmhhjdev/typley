@@ -1,0 +1,21 @@
+{
+  "id": 5,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "انگشت حلقه: کلیدهای س و م",
+  "explanation": "انگشت حلقه معمولاً کم‌تحرک‌تر است؛ با تمرین آرام کلیدهای س (حلقه چپ) و م (حلقه راست) را فعال کنید و بقیه انگشتان را ثابت نگه دارید.",
+  "targetKeys": ["س", "م", "ب", "ت"],
+  "fingerMap": {
+    "س": "left-ring",
+    "م": "right-ring",
+    "ب": "left-index",
+    "ت": "right-index"
+  },
+  "drillText": "سم مس بسم مست ستم تسم سم مس مست ستم بسم",
+  "passThreshold": {
+    "minAccuracy": 87,
+    "minWpm": 12
+  },
+  "isAssessment": false
+}

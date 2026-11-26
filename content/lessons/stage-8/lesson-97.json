@@ -1,0 +1,36 @@
+{
+  "id": 97,
+  "stage": 8,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "شبیه‌ساز آزمون سرعت فارسی",
+  "explanation": "مرحله پایانی دوره ۱۰۰ درسی تایپلی. تمام آموخته‌های خود را در دقت، ریتم و جایگاه انگشتان به کار بگیرید. (شبیه‌ساز آزمون سرعت فارسی)",
+  "targetKeys": [
+    "ش",
+    "س",
+    "ی",
+    "ب",
+    "ا",
+    "ت",
+    "ن",
+    "م",
+    "ک"
+  ],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky"
+  },
+  "drillText": "Consistent touch typing turns thoughts into clear words at speed in both Persian and English.",
+  "passThreshold": {
+    "minAccuracy": 94,
+    "minWpm": 36
+  },
+  "isAssessment": false
+}

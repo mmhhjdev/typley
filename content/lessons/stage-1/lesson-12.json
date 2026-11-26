@@ -1,0 +1,21 @@
+{
+  "id": 12,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "انتهای ردیف خانه: کلید گ",
+  "explanation": "برای زدن حرف «گ»، انگشت کوچک راست یک خانه به سمت راست حرکت می‌کند و بلافاصله به روی «ک» برمی‌گردد.",
+  "targetKeys": ["گ", "ک", "ا", "ل"],
+  "fingerMap": {
+    "گ": "right-pinky",
+    "ک": "right-pinky",
+    "ا": "right-index",
+    "ل": "left-index"
+  },
+  "drillText": "گل گام گیت گمان سنگ مکان گل گام سنگ گمان",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 15
+  },
+  "isAssessment": false
+}

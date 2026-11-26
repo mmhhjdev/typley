@@ -1,0 +1,30 @@
+{
+  "id": 29,
+  "stage": 2,
+  "type": "review",
+  "language": "fa",
+  "title": "مرور سه ردیف اصلی حروف فارسی",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (مرور سه ردیف اصلی حروف فارسی)",
+  "targetKeys": [
+    "ض",
+    "ص",
+    "ث",
+    "ه",
+    "خ",
+    "ح"
+  ],
+  "fingerMap": {
+    "ض": "left-pinky",
+    "ص": "left-ring",
+    "ث": "left-middle",
+    "ه": "right-middle",
+    "خ": "right-ring",
+    "ح": "right-pinky"
+  },
+  "drillText": "زبان طوطی ظرف ورود پاییز زیبا طراوت وطن آینده",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

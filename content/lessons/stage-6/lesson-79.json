@@ -1,0 +1,38 @@
+{
+  "id": 79,
+  "stage": 6,
+  "type": "lesson",
+  "language": "en",
+  "title": "Speed Building: 35+ WPM Target",
+  "explanation": "Keep your eyes on the screen and return every finger to A S D F and J K L ; after each stroke. (Speed Building: 35+ WPM Target)",
+  "targetKeys": [
+    "q",
+    "w",
+    "e",
+    "r",
+    "t",
+    "y",
+    "u",
+    "i",
+    "o",
+    "p"
+  ],
+  "fingerMap": {
+    "q": "left-pinky",
+    "w": "left-ring",
+    "e": "left-middle",
+    "r": "left-index",
+    "t": "left-index",
+    "y": "right-index",
+    "u": "right-index",
+    "i": "right-middle",
+    "o": "right-ring",
+    "p": "right-pinky"
+  },
+  "drillText": "clean TypeScript functions make frontend apps reliable and easy to test",
+  "passThreshold": {
+    "minAccuracy": 92,
+    "minWpm": 30
+  },
+  "isAssessment": false
+}

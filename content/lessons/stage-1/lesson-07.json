@@ -1,0 +1,23 @@
+{
+  "id": 7,
+  "stage": 1,
+  "type": "review",
+  "language": "fa",
+  "title": "مرور شش کلید میانی: س، ی، ب، ت، ن، م",
+  "explanation": "مرور دقیق شش کلید اصلی ردیف خانه با کلمه‌های معنادار فارسی برای تثبیت حافظه عضلانی.",
+  "targetKeys": ["س", "ی", "ب", "ت", "ن", "م"],
+  "fingerMap": {
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring"
+  },
+  "drillText": "سیب متن نیت ستم سنت بیست نیست تیم بست سمیت",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 15
+  },
+  "isAssessment": false
+}

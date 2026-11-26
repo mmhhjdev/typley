@@ -1,0 +1,26 @@
+{
+  "id": 49,
+  "stage": 4,
+  "type": "game",
+  "language": "fa",
+  "title": "تمرین جمله کامل با نشانه‌گذاری معیار",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (تمرین جمله کامل با نشانه‌گذاری معیار)",
+  "targetKeys": [
+    ".",
+    "،",
+    "؛",
+    "؟"
+  ],
+  "fingerMap": {
+    ".": "right-ring",
+    "،": "right-index",
+    "؛": "right-pinky",
+    "؟": "right-pinky"
+  },
+  "drillText": "توجه: در نگارش دقیق «تایپلی»، علائم (نقطه و ویرگول) بسیار مهم‌اند!",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

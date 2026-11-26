@@ -1,0 +1,21 @@
+{
+  "id": 6,
+  "stage": 1,
+  "type": "practice",
+  "language": "fa",
+  "title": "تمرین ترکیب س و م با ی و ن",
+  "explanation": "اکنون هر دو انگشت میانی و حلقه در دست چپ و راست درگیر می‌شوند. سعی کنید سرعت ضربه‌ها هم‌تراز باشد.",
+  "targetKeys": ["س", "م", "ی", "ن"],
+  "fingerMap": {
+    "س": "left-ring",
+    "م": "right-ring",
+    "ی": "left-middle",
+    "ن": "right-middle"
+  },
+  "drillText": "سیم نیم مین سن مسن سمی نسم سیم نیم مین سن",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 14
+  },
+  "isAssessment": false
+}

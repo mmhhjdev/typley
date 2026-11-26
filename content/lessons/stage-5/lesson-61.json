@@ -1,0 +1,26 @@
+{
+  "id": 61,
+  "stage": 5,
+  "type": "lesson",
+  "language": "fa",
+  "title": "بازی آموزشی سرعت در واژگان فارسی",
+  "explanation": "در کلیدهای ترکیبی با Shift، همواره کلید Shift را با انگشت کوچک دست مقابل نگه دارید. (بازی آموزشی سرعت در واژگان فارسی)",
+  "targetKeys": [
+    "پ",
+    "ژ",
+    "آ",
+    "ئ"
+  ],
+  "fingerMap": {
+    "پ": "left-pinky",
+    "ژ": "right-pinky",
+    "آ": "right-index",
+    "ئ": "right-index"
+  },
+  "drillText": "توسعه فناوری اطلاعات در ایران با تلاش مهندسان جوان شتاب گرفته است.",
+  "passThreshold": {
+    "minAccuracy": 91,
+    "minWpm": 27
+  },
+  "isAssessment": false
+}

@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "اصول نشستن و ریتم: کلیدهای ی و ن",
+  "explanation": "مچ دست‌ها را کمی بالاتر از لبه میز و شانه را آرام نگه دارید. در این درس انگشت میانی چپ روی ی و انگشت میانی راست روی ن قرار می‌گیرد.",
+  "targetKeys": ["ی", "ن", "ب", "ت"],
+  "fingerMap": {
+    "ی": "left-middle",
+    "ن": "right-middle",
+    "ب": "left-index",
+    "ت": "right-index"
+  },
+  "drillText": "ین نی بنی تنی نین بین تی نی ین نی بین تین",
+  "passThreshold": {
+    "minAccuracy": 86,
+    "minWpm": 10
+  },
+  "isAssessment": false
+}

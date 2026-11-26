@@ -1,0 +1,38 @@
+{
+  "id": 96,
+  "stage": 8,
+  "type": "practice",
+  "language": "mixed",
+  "title": "مرور جامع ۲: کلیدهای انگلیسی و علائم",
+  "explanation": "مرحله پایانی دوره ۱۰۰ درسی تایپلی. تمام آموخته‌های خود را در دقت، ریتم و جایگاه انگشتان به کار بگیرید. (مرور جامع ۲: کلیدهای انگلیسی و علائم)",
+  "targetKeys": [
+    "a",
+    "s",
+    "d",
+    "f",
+    "j",
+    "k",
+    "l",
+    "e",
+    "i",
+    "o"
+  ],
+  "fingerMap": {
+    "a": "left-pinky",
+    "s": "left-ring",
+    "d": "left-middle",
+    "f": "left-index",
+    "j": "right-index",
+    "k": "right-middle",
+    "l": "right-ring",
+    "e": "left-middle",
+    "i": "right-middle",
+    "o": "right-ring"
+  },
+  "drillText": "در آزمون جامع تایپلی، متن کامل را با حفظ آرامش، دقت بالا و استفاده صحیح از نیم‌فاصله بنویسید.",
+  "passThreshold": {
+    "minAccuracy": 94,
+    "minWpm": 36
+  },
+  "isAssessment": false
+}

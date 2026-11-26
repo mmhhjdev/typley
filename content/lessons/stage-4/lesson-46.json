@@ -1,0 +1,26 @@
+{
+  "id": 46,
+  "stage": 4,
+  "type": "practice",
+  "language": "fa",
+  "title": "تمرین افعال با پیشوند «می» و نیم‌فاصله",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (تمرین افعال با پیشوند «می» و نیم‌فاصله)",
+  "targetKeys": [
+    ".",
+    "،",
+    "؛",
+    "؟"
+  ],
+  "fingerMap": {
+    ".": "right-ring",
+    "،": "right-index",
+    "؛": "right-pinky",
+    "؟": "right-pinky"
+  },
+  "drillText": "چرا تمرین روزانه مهم است؟ زیرا مهارت، دقت و سرعت را هم‌زمان می‌سازد.",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

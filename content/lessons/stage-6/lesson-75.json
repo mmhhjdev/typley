@@ -1,0 +1,34 @@
+{
+  "id": 75,
+  "stage": 6,
+  "type": "lesson",
+  "language": "en",
+  "title": "Educational Game: English Rhythm Sprint",
+  "explanation": "Keep your eyes on the screen and return every finger to A S D F and J K L ; after each stroke. (Educational Game: English Rhythm Sprint)",
+  "targetKeys": [
+    "a",
+    "s",
+    "d",
+    "f",
+    "j",
+    "k",
+    "l",
+    ";"
+  ],
+  "fingerMap": {
+    "a": "left-pinky",
+    "s": "left-ring",
+    "d": "left-middle",
+    "f": "left-index",
+    "j": "right-index",
+    "k": "right-middle",
+    "l": "right-ring",
+    ";": "right-pinky"
+  },
+  "drillText": "clean TypeScript functions make frontend apps reliable and easy to test",
+  "passThreshold": {
+    "minAccuracy": 92,
+    "minWpm": 30
+  },
+  "isAssessment": false
+}

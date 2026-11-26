@@ -1,0 +1,36 @@
+{
+  "id": 95,
+  "stage": 8,
+  "type": "lesson",
+  "language": "mixed",
+  "title": "مرور جامع ۱: کلیدهای فارسی و نیم‌فاصله",
+  "explanation": "مرحله پایانی دوره ۱۰۰ درسی تایپلی. تمام آموخته‌های خود را در دقت، ریتم و جایگاه انگشتان به کار بگیرید. (مرور جامع ۱: کلیدهای فارسی و نیم‌فاصله)",
+  "targetKeys": [
+    "ش",
+    "س",
+    "ی",
+    "ب",
+    "ا",
+    "ت",
+    "ن",
+    "م",
+    "ک"
+  ],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky"
+  },
+  "drillText": "مهارت تایپ ده‌انگشتی درهای تازه‌ای برای نویسندگی، پژوهش و برنامه‌نویسی حرفه‌ای می‌گشاید.",
+  "passThreshold": {
+    "minAccuracy": 94,
+    "minWpm": 36
+  },
+  "isAssessment": false
+}

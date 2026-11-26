@@ -1,0 +1,40 @@
+{
+  "id": 66,
+  "stage": 5,
+  "type": "practice",
+  "language": "fa",
+  "title": "تمرین دقت ۹۵ درصدی در متون معیار",
+  "explanation": "در کلیدهای ترکیبی با Shift، همواره کلید Shift را با انگشت کوچک دست مقابل نگه دارید. (تمرین دقت ۹۵ درصدی در متون معیار)",
+  "targetKeys": [
+    "ش",
+    "س",
+    "ی",
+    "ب",
+    "ل",
+    "ا",
+    "ت",
+    "ن",
+    "م",
+    "ک",
+    "گ"
+  ],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ل": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky",
+    "گ": "right-pinky"
+  },
+  "drillText": "نوشتن متن‌های بلند فارسی بدون خستگی نیازمند ریتم آرام و تنفس منظم است.",
+  "passThreshold": {
+    "minAccuracy": 91,
+    "minWpm": 27
+  },
+  "isAssessment": false
+}

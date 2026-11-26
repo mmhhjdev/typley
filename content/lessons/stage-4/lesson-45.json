@@ -1,0 +1,26 @@
+{
+  "id": 45,
+  "stage": 4,
+  "type": "lesson",
+  "language": "fa",
+  "title": "آموزش نیم‌فاصله (ZWNJ) در کلمه‌های ترکیبی",
+  "explanation": "نشانه‌گذاری دقیق و نیم‌فاصله نشانه تسلط واقعی در تایپ حرفه‌ای فارسی است. (آموزش نیم‌فاصله (ZWNJ) در کلمه‌های ترکیبی)",
+  "targetKeys": [
+    "!",
+    ":",
+    "«",
+    "»"
+  ],
+  "fingerMap": {
+    "!": "right-index",
+    ":": "right-index",
+    "«": "right-index",
+    "»": "right-index"
+  },
+  "drillText": "توجه: در نگارش دقیق «تایپلی»، علائم (نقطه و ویرگول) بسیار مهم‌اند!",
+  "passThreshold": {
+    "minAccuracy": 90,
+    "minWpm": 24
+  },
+  "isAssessment": false
+}

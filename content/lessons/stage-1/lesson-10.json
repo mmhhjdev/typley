@@ -1,0 +1,22 @@
+{
+  "id": 10,
+  "stage": 1,
+  "type": "practice",
+  "language": "fa",
+  "title": "هماهنگی دست راست: ت، ن، م، ک",
+  "explanation": "تمرین متمرکز برای چهار انگشت دست راست روی ردیف خانه. از فشار زیاد روی صفحه‌کلید خودداری کنید.",
+  "targetKeys": ["ت", "ن", "م", "ک", " "],
+  "fingerMap": {
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky",
+    " ": "thumb"
+  },
+  "drillText": "تن من کم نمک مکت نکت منک تمن تن من کم نمک",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 14
+  },
+  "isAssessment": false
+}

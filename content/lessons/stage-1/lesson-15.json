@@ -1,0 +1,28 @@
+{
+  "id": 15,
+  "stage": 1,
+  "type": "assessment",
+  "language": "fa",
+  "title": "آزمون پایان مرحله ۱: تسلط بر ردیف خانه",
+  "explanation": "آزمون رسمی مرحله اول برای سنجش آمادگی ورود به ردیف بالا و پایین. بدون نگاه به صفحه‌کلید و با دقت بالا تایپ کنید.",
+  "targetKeys": ["ش", "س", "ی", "ب", "ل", "ا", "ت", "ن", "م", "ک", "گ"],
+  "fingerMap": {
+    "ش": "left-pinky",
+    "س": "left-ring",
+    "ی": "left-middle",
+    "ب": "left-index",
+    "ل": "left-index",
+    "ا": "right-index",
+    "ت": "right-index",
+    "ن": "right-middle",
+    "م": "right-ring",
+    "ک": "right-pinky",
+    "گ": "right-pinky"
+  },
+  "drillText": "سلام نیما کتاب گام نخست تایپ آسان است با تمرین منظم سرعت دست ما بالا می‌ماند",
+  "passThreshold": {
+    "minAccuracy": 92,
+    "minWpm": 20
+  },
+  "isAssessment": true
+}

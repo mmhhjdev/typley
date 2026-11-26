@@ -1,0 +1,21 @@
+{
+  "id": 3,
+  "stage": 1,
+  "type": "lesson",
+  "language": "fa",
+  "title": "تمرین هماهنگی چهار حرف نخست: ب، ت، ی، ن",
+  "explanation": "با ترکیب چهار کلید اول ردیف خانه، بدون نگاه به صفحه‌کلید کلمه‌ها و هجاهای کوتاه فارسی را با ریتم یکنواخت تایپ کنید.",
+  "targetKeys": ["ب", "ت", "ی", "ن"],
+  "fingerMap": {
+    "ب": "left-index",
+    "ت": "right-index",
+    "ی": "left-middle",
+    "ن": "right-middle"
+  },
+  "drillText": "بیت نیت تیب بین تین نیب بیت نیت بین تیب",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 11
+  },
+  "isAssessment": false
+}

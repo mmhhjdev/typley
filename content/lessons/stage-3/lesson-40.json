@@ -1,0 +1,28 @@
+{
+  "id": 40,
+  "stage": 3,
+  "type": "practice",
+  "language": "mixed",
+  "title": "تمرین ترکیبی قیمت و درصد",
+  "explanation": "برای رسیدن به ردیف اعداد، دست را کمی به بالا بکشید و بدون نگاه کردن به صفحه‌کلید عدد دقیق را بزنید. (تمرین ترکیبی قیمت و درصد)",
+  "targetKeys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "fingerMap": {
+    "1": "left-pinky",
+    "2": "left-ring",
+    "3": "left-middle",
+    "4": "left-index",
+    "5": "left-index"
+  },
+  "drillText": "نسخه 2 و شماره 48 در تاریخ 1405 با کد 7390 ثبت شد",
+  "passThreshold": {
+    "minAccuracy": 89,
+    "minWpm": 21
+  },
+  "isAssessment": false
+}

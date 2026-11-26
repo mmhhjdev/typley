@@ -1,0 +1,28 @@
+{
+  "id": 19,
+  "stage": 2,
+  "type": "practice",
+  "language": "fa",
+  "title": "ردیف بالا: کلیدهای ص و ث",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (ردیف بالا: کلیدهای ص و ث)",
+  "targetKeys": [
+    "ز",
+    "ط",
+    "ظ",
+    "و",
+    "ئ"
+  ],
+  "fingerMap": {
+    "ز": "left-middle",
+    "ط": "left-ring",
+    "ظ": "left-pinky",
+    "و": "right-middle",
+    "ئ": "right-index"
+  },
+  "drillText": "زبان طوطی ظرف ورود پاییز زیبا طراوت وطن آینده",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}

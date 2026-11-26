@@ -1,0 +1,28 @@
+{
+  "id": 18,
+  "stage": 2,
+  "type": "lesson",
+  "language": "fa",
+  "title": "تمرین میانی ردیف بالا",
+  "explanation": "پس از زدن هر کلید در ردیف بالا یا پایین، انگشت را بلافاصله به موقعیت پایه در ردیف خانه بازگردانید. (تمرین میانی ردیف بالا)",
+  "targetKeys": [
+    "ج",
+    "چ",
+    "ر",
+    "ذ",
+    "د"
+  ],
+  "fingerMap": {
+    "ج": "right-pinky",
+    "چ": "right-pinky",
+    "ر": "left-index",
+    "ذ": "left-index",
+    "د": "right-index"
+  },
+  "drillText": "جشن چشم روز ذهن درس جام چراغ راه دست زمان",
+  "passThreshold": {
+    "minAccuracy": 88,
+    "minWpm": 18
+  },
+  "isAssessment": false
+}
